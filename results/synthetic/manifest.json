@@ -1,0 +1,38 @@
+{
+  "input_name": "tqa_synthetic.wav",
+  "input_sha256": "626a72b86fac065fd7f66dc9c1772fdaf92e5ac04a25f12af94641b60c095a44",
+  "sample_rate": 16000,
+  "sample_width": 2,
+  "channels": 2,
+  "frames": 32000,
+  "input_bytes": 128044,
+  "seed": 13,
+  "software": {
+    "python": {
+      "version": "3.14.5",
+      "implementation": "cpython"
+    },
+    "numpy": {
+      "version": "2.4.5"
+    },
+    "platform": {
+      "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+      "system": "Darwin",
+      "release": "25.4.0",
+      "machine": "arm64",
+      "processor": "arm"
+    }
+  },
+  "parameters": {
+    "bits": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "block_sizes": [
+      256,
+      512
+    ]
+  }
+}

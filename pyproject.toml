@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "turboquant-audio"
+version = "0.1.0"
+description = "Research prototype for TurboQuant-style waveform audio compression."
+readme = "README.md"
+requires-python = ">=3.14,<3.15"
+license = "MIT"
+keywords = ["audio", "compression", "quantization", "turboquant", "negative-results"]
+dependencies = ["numpy==2.4.5"]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2504.19874"
+
+[project.scripts]
+tqa = "turboquant_audio.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
